@@ -9,7 +9,7 @@ body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui,
     sans-serif;
-  background-color: #0054d2;
+  background-color: #fbfbfb;
   color: #222;
 }
 
@@ -18,9 +18,9 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 12px 24px;
-  background-color: #b80019; /* v1 헤더 색상 (v2에서 이 색만 바꿔도 됨) */
+  background-color: #003ae8; /* v1 헤더 색상 (v2에서 이 색만 바꿔도 됨) */
   color: #fff;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 4px rgba(23, 109, 248, 0.08);
 }
 
 .cs-header-left {
